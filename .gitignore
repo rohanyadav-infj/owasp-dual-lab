@@ -1,0 +1,11 @@
+# Ignore docs folder
+docs/
+
+# Ignore environment secrets
+.env
+
+# Ignore node modules (important)
+node_modules/
+
+# Ignore logs
+*.log
